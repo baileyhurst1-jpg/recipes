@@ -4,4 +4,5 @@
 * lemon
 * salt
 ##instructions
-* peel avocado please
+* peel avocado
+* put avocado into bowl
