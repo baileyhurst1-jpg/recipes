@@ -4,4 +4,4 @@
 * lemon
 * salt
 ##instructions
-eat it
+put one avocado into bowl 
